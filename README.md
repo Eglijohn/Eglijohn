@@ -27,6 +27,8 @@ I make minecraft mods and java stuff
 
 <img src="https://img.shields.io/github/stars/The-Blub/brew-addon?style=for-the-badge&color=f9e2af&labelColor=1e1e2e" />
 
+**Brew Mod**: A minecraft utility client
+
 ### Nerd stats
 
 <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=82262&api_domain=hackatime.hackclub.com&theme=catppuccin_mocha&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=6&hide=other,json,glsl%20file&hide_border=true" />
